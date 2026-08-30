@@ -1,0 +1,16 @@
+# 双色球智能分析预测系统依赖
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+xgboost>=2.0
+hmmlearn>=0.3
+torch>=2.0
+matplotlib>=3.7
+PyQt6>=6.5
+
+# 可选依赖
+# 飞书云文档同步（需配置 app_id/app_secret）
+# lark-oapi>=1.0
+# PDF 用户手册生成
+# reportlab>=4.0

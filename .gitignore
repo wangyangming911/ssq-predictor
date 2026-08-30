@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 生成的大文件（模型权重、可执行程序 —— 不提交，EXE 走 GitHub Release）
+data/model.pkl
+data/lstm.pt
+dist/
+build/
+
+# PyInstaller
+*.spec
+*.manifest
+
+# 本地配置与日志（含飞书凭证，勿提交）
+config/feishu_config.json
+logs/
+*.log
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

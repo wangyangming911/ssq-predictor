@@ -1,0 +1,8 @@
+{
+  "app_id": "cli_xxxxxxxxxxxxxxxx",
+  "app_secret": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "app_token": "",
+  "spreadsheet_token": "",
+  "folder_token": "",
+  "说明": "将本文件复制为 feishu_config.json 并填写真实凭证。app_token 为多维表格 app 的唯一标识；若留空则由程序自动创建。"
+}
