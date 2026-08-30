@@ -12,7 +12,6 @@ dist/
 build/
 
 # PyInstaller
-*.spec
 *.manifest
 
 # 本地配置与日志（含飞书凭证，勿提交）

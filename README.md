@@ -22,7 +22,12 @@ ssq_project/
 │   ├── predict.py                   # 预测与守号方案
 │   ├── feishu_sync.py               # 飞书云文档同步（预留凭证）
 │   ├── report.py                    # 模型报告与图表生成
-│   └── gui.py                       # 桌面 GUI（PyQt6）
+│   ├── gui.py                       # 桌面 GUI（PyQt6）
+│   ├── make_icon.py                 # 生成霓虹科技风图标 icon.ico
+│   └── make_shortcut.py             # 创建桌面快捷方式（固定图标）
+├── assets/
+│   ├── icon.ico                     # 程序图标（多尺寸）
+│   └── icon_preview.png             # 图标预览
 ├── reports/
 │   ├── analysis_report.md           # 统计分析报告
 │   ├── backtest_results.json        # 回测结果
@@ -60,6 +65,24 @@ python src/predict.py
 # 6. 启动桌面程序
 python src/gui.py
 ```
+
+## 打包为 EXE 与桌面安装
+
+### 生成桌面程序
+
+```bash
+python src/make_icon.py              # 生成 assets/icon.ico（霓虹双球图标）
+python -m PyInstaller lottery_predictor.spec --noconfirm   # 打包为单文件 EXE（已嵌入图标）
+```
+
+打包产物为 `dist/lottery_predictor.exe`（自包含，历史数据已内置，无需 Python 环境）。
+
+### 安装到桌面（快捷方式 + 固定图标）
+
+1. 将 `lottery_predictor.exe` 放入桌面目录（如 `桌面\双色球智能分析预测系统\`）。
+2. 运行 `python src/make_shortcut.py`，在桌面生成「双色球智能分析预测系统」快捷方式，图标固定为内置霓虹图标。
+
+> 说明：图标已通过 `icon=` 参数嵌入 EXE 本体，因此资源管理器、任务栏、开始菜单、快捷方式显示一致。
 
 ## 核心结论（客观、非虚报）
 
